@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-label="Khanh Nguyen, EnnHnahK. Unity game developer">
+<style>
+text{font-family:Consolas,monospace;fill:#70f5ad;font-size:20px}
+.row{opacity:0;animation:show 15s infinite}
+.reveal{animation:typing 15s infinite}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+@keyframes show{0%,33.32%{opacity:1}33.33%,100%{opacity:0}}
+@keyframes typing{0%,33.33%,100%{transform:translateX(0)}16%,29%{transform:translateX(var(--end))}}
+@media(prefers-reduced-motion:reduce){.row,.reveal,.cursor{animation:none}.first{opacity:1}.reveal{transform:translateX(var(--end))}}
+</style>
+<rect width="840" height="240" rx="16" fill="#081713"/>
+<path d="M0 45H840" stroke="#24453b"/>
+<circle cx="28" cy="23" r="6" fill="#ff827c"/><circle cx="49" cy="23" r="6" fill="#ffd275"/><circle cx="70" cy="23" r="6" fill="#70f5ad"/>
+<text x="420" y="28" text-anchor="middle" style="font-size:16px;fill:#99bcb0">EnnHnahK@github ~ /profile</text>
+<text x="32" y="84">$ whoami</text>
+<text x="30" y="143" style="font-size:50px;font-weight:bold;fill:#edfff7">Khanh Nguyen</text>
+<text x="32" y="201">$ I</text>
+<g class="row first" style="animation-delay:0s"><text x="82" y="201" textLength="324" lengthAdjust="spacingAndGlyphs">build games with Unity &amp; C#</text><g class="reveal" style="--end:324px;animation-delay:0s;animation-timing-function:steps(27)"><rect x="82" y="176" width="405" height="36" fill="#081713"/><rect class="cursor" x="83" y="182" width="10" height="23" fill="#70f5ad"/></g></g>
+<g class="row " style="animation-delay:5s"><text x="82" y="201" textLength="360" lengthAdjust="spacingAndGlyphs">make tools for game developers</text><g class="reveal" style="--end:360px;animation-delay:5s;animation-timing-function:steps(30)"><rect x="82" y="176" width="405" height="36" fill="#081713"/><rect class="cursor" x="83" y="182" width="10" height="23" fill="#70f5ad"/></g></g>
+<g class="row " style="animation-delay:10s"><text x="82" y="201" textLength="372" lengthAdjust="spacingAndGlyphs">explore blockchain and security</text><g class="reveal" style="--end:372px;animation-delay:10s;animation-timing-function:steps(31)"><rect x="82" y="176" width="405" height="36" fill="#081713"/><rect class="cursor" x="83" y="182" width="10" height="23" fill="#70f5ad"/></g></g>
+<g fill="none" stroke="#70f5ad" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"><path d="M647 104Q621 104 615 131L605 178Q605 206 629 190L653 166H721L745 190Q769 206 769 178L759 131Q753 104 727 104Z"/><path d="M637 135h26m-13-13v26M687 104V85h22V69"/><circle cx="722" cy="142" r="4"/><circle cx="738" cy="126" r="4"/></g>
+</svg>

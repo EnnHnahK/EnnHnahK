@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="130" viewBox="0 0 900 130">
+<rect x="1" y="1" width="898" height="128" rx="15" fill="#101720" stroke="#304050"/>
+<g font-family="monospace">
+<circle cx="36" cy="38" r="5" fill="#76e6ff"/>
+<text x="52" y="44" font-size="18" fill="#c0ccdc">TOTAL APPS</text>
+<text x="30" y="99" font-size="42" font-weight="bold" fill="#76e6ff">24</text>
+<path d="M300 25v80" stroke="#304050" stroke-width="2"/>
+<circle cx="336" cy="38" r="5" fill="#b4fc65"/>
+<text x="352" y="44" font-size="18" fill="#c0ccdc">LIVE</text>
+<text x="330" y="99" font-size="42" font-weight="bold" fill="#b4fc65">19</text>
+<path d="M600 25v80" stroke="#304050" stroke-width="2"/>
+<circle cx="636" cy="38" r="5" fill="#caa2ff"/>
+<text x="652" y="44" font-size="18" fill="#c0ccdc">ARCHIVE</text>
+<text x="630" y="99" font-size="42" font-weight="bold" fill="#caa2ff">5</text>
+</g></svg>
